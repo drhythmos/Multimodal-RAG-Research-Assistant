@@ -1,0 +1,23 @@
+name: multimodal-rag-executor
+version: 0.1
+description: >
+  Jina Executor for multimodal RAG: upload PDF research papers, extract text and images, index with FAISS, and answer queries using OpenAI GPT.
+keywords:
+  - jina
+  - rag
+  - pdf
+  - openai
+  - faiss
+  - multimodal
+author:
+  name: Girinath V
+  email: girinathv48@gmail.com
+license: MIT
+type: executor
+platform: python
+runtime: "python>=3.10"
+entrypoint: executor.py
+install:
+  - pip install -r requirements.txt
+  - pip install -U docarray==0.21.0
+  - pip install langchain langchain-community langchain-openai faiss-cpu gradio pypdf

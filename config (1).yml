@@ -1,0 +1,16 @@
+jtype: executor
+metas:
+  name: multimodal-rag-executor
+  description: >
+    Jina Executor for multimodal RAG: PDF upload, text+image indexing with FAISS, OpenAI LLM query.
+  author: Girinath V
+  version: 0.1
+  keywords: [jina, rag, pdf, openai, faiss, multimodal]
+  license: MIT
+  url: "https://github.com/yourusername/multimodal-rag-executor"
+requests:
+  on:
+    /upload:
+      description: "Upload PDFs, extract text/images, and index them."
+    /query:
+      description: "Query the indexed content and retrieve answers with relevant images."
